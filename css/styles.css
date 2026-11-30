@@ -405,6 +405,19 @@ footer {
     color: #9ca3af;
 }
 
+.firma-invictvs {
+    margin-top: 0.75rem;
+    font-size: 0.75rem;
+    line-height: 1.5;
+    color: #9ca3af;
+    overflow-wrap: break-word;
+}
+
+.firma-invictvs-marca {
+    font-weight: 600;
+    color: #d1d5db;
+}
+
 /* Service Detail Pages */
 .service-detail-hero {
     background: linear-gradient(135deg, var(--primary-color) 0%, #1e40af 100%);
