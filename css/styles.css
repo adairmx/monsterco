@@ -416,6 +416,12 @@ footer {
 .firma-invictvs-marca {
     font-weight: 600;
     color: #d1d5db;
+    text-decoration: none;
+}
+
+.firma-invictvs-marca:hover {
+    color: white;
+    text-decoration: underline;
 }
 
 /* Service Detail Pages */
